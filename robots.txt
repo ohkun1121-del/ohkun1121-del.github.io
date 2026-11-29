@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ohkun1121-del.github.io/sitemap.xml
 Sitemap: https://ohkun1121-del.github.io/ohkun/sitemap.xml
